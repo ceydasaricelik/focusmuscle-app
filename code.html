@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FocusMuscle - The Living Journal</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#a4f0e9",
+              "surface-container-high": "#e7e9e2",
+              "on-primary-fixed": "#004844",
+              "outline": "#787c75",
+              "secondary-fixed": "#ffdbd0",
+              "surface-bright": "#fafaf5",
+              "on-primary": "#e1fffb",
+              "inverse-on-surface": "#9c9d99",
+              "primary-container": "#a4f0e9",
+              "surface-container-highest": "#e0e4dc",
+              "tertiary-dim": "#25596c",
+              "on-secondary-fixed-variant": "#785246",
+              "on-secondary-fixed": "#58372c",
+              "surface-container-lowest": "#ffffff",
+              "primary": "#146a65",
+              "surface-container": "#edefe8",
+              "surface-container-low": "#f3f4ee",
+              "on-tertiary-container": "#1f5467",
+              "on-tertiary-fixed": "#014154",
+              "on-error-container": "#6e0a12",
+              "surface-tint": "#146a65",
+              "secondary": "#7c5649",
+              "inverse-surface": "#0d0f0c",
+              "outline-variant": "#afb3ac",
+              "tertiary-fixed": "#b2e4fb",
+              "secondary-fixed-dim": "#fcc9b9",
+              "on-primary-container": "#005c57",
+              "secondary-container": "#ffdbd0",
+              "on-background": "#2f342e",
+              "on-secondary": "#fff7f5",
+              "error": "#a83836",
+              "primary-fixed-dim": "#97e2db",
+              "tertiary-fixed-dim": "#a4d6ed",
+              "on-secondary-container": "#6d493d",
+              "surface-variant": "#e0e4dc",
+              "tertiary": "#336579",
+              "on-primary-fixed-variant": "#0d6661",
+              "on-tertiary": "#f2faff",
+              "surface": "#fafaf5",
+              "error-container": "#fa746f",
+              "surface-dim": "#d8dbd3",
+              "inverse-primary": "#a7f3ec",
+              "primary-dim": "#005e58",
+              "on-surface-variant": "#5c605a",
+              "on-error": "#fff7f6",
+              "on-tertiary-fixed-variant": "#2b5e71",
+              "background": "#fafaf5",
+              "error-dim": "#67040d",
+              "secondary-dim": "#6f4a3e",
+              "tertiary-container": "#b2e4fb",
+              "on-surface": "#2f342e"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #fafaf5; /* surface */
+        color: #2f342e; /* on-surface */
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col items-center">
+<!-- TopAppBar -->
+<header class="bg-[#fafaf5] dark:bg-stone-900 flex justify-between items-center w-full px-6 py-4 fixed top-0 z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-teal-600 dark:text-teal-400" data-icon="bubble_chart">bubble_chart</span>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-xl text-teal-800 dark:text-teal-200">FocusMuscle</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="Ceyda's profile avatar" class="w-full h-full object-cover" data-alt="close-up portrait of a young woman with a friendly smile, soft natural lighting, outdoor park background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGZFxfrfR9P0hjHwLQKC_ZAzwJiMlcMw24sUGFKutbBwoxzBsFlIUw5V0R3mqP0udSB5GYxlxgySJyM1_M2lW9nKaRAHhCmDrqth71RytFqW0kTzQIQfwI8pnXLo2f6X-8uCbnQHLH_YhBK2rUwrjrEm4wE_WcbS9A36lIyTaDQXjhOS55nf5riP0k5QMvSs_sFgX7bZITjdmQdmMwUmzuzlvFNDjd9lySMkV59XlwADtXImIFtG0eGjGh2Gw8zvbTn_kivN-oR3Q"/>
+</div>
+</header>
+<main class="w-full max-w-md pt-24 pb-32 px-6 flex flex-col gap-10">
+<!-- Hero Section: Greeting -->
+<section class="flex flex-col gap-4">
+<div class="flex items-end justify-between">
+<div>
+<span class="font-label text-xs uppercase tracking-widest text-outline">Today's Energy</span>
+<h2 class="text-4xl font-extrabold tracking-tight mt-1">G'day, Ceyda!</h2>
+</div>
+<div class="bg-primary-container p-4 rounded-xl flex items-center justify-center relative overflow-hidden">
+<span class="material-symbols-outlined text-4xl text-on-primary-container relative z-10" data-icon="fitness_center">fitness_center</span>
+<div class="absolute -right-1 -top-1 w-6 h-6 bg-secondary-container rounded-full flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-[14px] text-on-secondary-container" data-icon="filter_vintage">filter_vintage</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Willpower Display -->
+<section class="relative">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col items-center justify-center text-center shadow-[0_8px_24px_rgba(47,52,46,0.04)] border border-outline-variant/10">
+<div class="relative w-48 h-48 flex items-center justify-center">
+<!-- Circular Progress Illusion -->
+<svg class="absolute w-full h-full -rotate-90">
+<circle class="text-surface-container-highest" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary-fixed" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="553" stroke-dashoffset="138" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="flex flex-col">
+<span class="text-4xl font-extrabold tracking-tighter text-on-surface">2,450</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Willpower Points</span>
+</div>
+</div>
+<div class="mt-6 px-6 py-2 bg-primary-container/30 rounded-full">
+<span class="text-sm font-semibold text-on-primary-container">Keep grinding, champ!</span>
+</div>
+</div>
+</section>
+<!-- Grind List (Tasks) -->
+<section class="flex flex-col gap-6">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-bold tracking-tight">Daily Grind</h3>
+<span class="font-label text-xs text-primary font-bold">2 Remaining</span>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Task Card 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-5 flex items-center justify-between shadow-[0_4px_16px_rgba(47,52,46,0.03)] group hover:scale-[1.02] transition-transform duration-300">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="menu_book">menu_book</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-lg">Read for 30m</span>
+<span class="text-xs text-on-surface-variant">Sharpens the mind</span>
+</div>
+</div>
+<div class="bg-primary-fixed px-3 py-1 rounded-full">
+<span class="text-[10px] font-bold text-on-primary-fixed">+50 PTS</span>
+</div>
+</div>
+<!-- Task Card 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-5 flex items-center justify-between shadow-[0_4px_16px_rgba(47,52,46,0.03)] group hover:scale-[1.02] transition-transform duration-300">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="self_improvement">self_improvement</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-lg">Meditate</span>
+<span class="text-xs text-on-surface-variant">Focus alignment</span>
+</div>
+</div>
+<div class="bg-primary-fixed px-3 py-1 rounded-full">
+<span class="text-[10px] font-bold text-on-primary-fixed">+50 PTS</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Reward Shop -->
+<section class="flex flex-col gap-6">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-bold tracking-tight">Reward Shop</h3>
+<span class="font-label text-xs text-secondary font-bold">Treat Yourself</span>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<!-- Reward 1 -->
+<div class="min-w-[160px] bg-secondary-container/20 rounded-xl p-5 flex flex-col gap-4 border border-secondary-container/30">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="movie">movie</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-base">Netflix</span>
+<span class="text-[10px] text-on-secondary-container/70">1 Hour Session</span>
+</div>
+<div class="bg-secondary-container px-3 py-1 rounded-full self-start">
+<span class="text-[10px] font-bold text-on-secondary-container">-300 PTS</span>
+</div>
+</div>
+<!-- Reward 2 -->
+<div class="min-w-[160px] bg-tertiary-container/20 rounded-xl p-5 flex flex-col gap-4 border border-tertiary-container/30">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="icecream">icecream</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-base">Treat Snack</span>
+<span class="text-[10px] text-on-tertiary-container/70">Small indulgence</span>
+</div>
+<div class="bg-secondary-container px-3 py-1 rounded-full self-start">
+<span class="text-[10px] font-bold text-on-secondary-container">-300 PTS</span>
+</div>
+</div>
+<!-- Reward 3 -->
+<div class="min-w-[160px] bg-surface-container-highest rounded-xl p-5 flex flex-col gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="videogame_asset">videogame_asset</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-base">Gaming</span>
+<span class="text-[10px] text-on-surface-variant">30m Session</span>
+</div>
+<div class="bg-secondary-container px-3 py-1 rounded-full self-start">
+<span class="text-[10px] font-bold text-on-secondary-container">-500 PTS</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fafaf5]/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_-8px_24px_rgba(47,52,46,0.06)] rounded-t-[3rem]">
+<!-- Journal (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#e0e4dc] dark:bg-stone-700 text-teal-900 dark:text-teal-100 rounded-full px-5 py-2 Active: scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-wider">Journal</span>
+</a>
+<!-- Muscle -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 p-2 hover:bg-[#f3f4ee] dark:hover:bg-stone-800 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-wider">Muscle</span>
+</a>
+<!-- Shop -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 p-2 hover:bg-[#f3f4ee] dark:hover:bg-stone-800 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="local_mall">local_mall</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-wider">Shop</span>
+</a>
+<!-- Settings -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 p-2 hover:bg-[#f3f4ee] dark:hover:bg-stone-800 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-wider">Settings</span>
+</a>
+</nav>
+</body></html>
